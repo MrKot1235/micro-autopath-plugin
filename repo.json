@@ -1,0 +1,15 @@
+[{
+  "Name": "autopath",
+  "Description": "Plugin to autocomplete paths in Micro",
+  "Website": "CHANGE",
+  "Tags": ["text", "path", "directory", "file", "autocompletion"],
+  "Versions": [
+    {
+      "Version": "1.0.0",
+      "Url": "CHANGE",
+      "Require": {
+        "micro": ">=2.0.0-1"
+      }
+    }
+  ]
+}]
